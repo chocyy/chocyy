@@ -1,5 +1,5 @@
 ## Hi there 👋
-<img width="1818" height="967" alt="image" src="https://github.com/user-attachments/assets/409f08e8-8eec-4a32-87bf-b07c867d160e" />
+![GitHub Metrics](/github-metrics.svg)
 
 <!--
 **chocyy/chocyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
