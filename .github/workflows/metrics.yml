@@ -16,8 +16,7 @@ jobs:
           user: chocyy
           template: classic
           filename: github-metrics.svg
-          config_timezone: Europe/London
-          config_display: dark
+                  config_timezone: Europe/London
           base: header, activity, community, repositories
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
@@ -27,4 +26,15 @@ jobs:
           plugin_habits_from: 200
           plugin_achievements: yes
           plugin_achievements_threshold: C
+          extras_features: yes
+          extras_css: |
+            svg {
+              color: #c9d1d9;
+            }
+            h2, h3 {
+              color: #a371f7 !important;
+            }
+            .chart-bars .entry .value, .field svg {
+              fill: #a371f7 !important;
+            }
 
