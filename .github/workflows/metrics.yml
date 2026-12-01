@@ -24,6 +24,10 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_other: yes
           plugin_languages_colors: github
+          plugin_stack: yes
+          plugin_stack_items: java, c, javascript, docker, html5, css3, typescript, react, nodejs, python, git, vscode
+          plugin_stack_display: icons
+          plugin_stack_limit: 0
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_achievements: yes
